@@ -1,7 +1,11 @@
-const { Telegraf } = require('telegraf');
+const token = process.env.BOT_TOKEN;
+if (!token) {
+  console.error('BOT_TOKEN is missing. Set BOT_TOKEN in the environment before starting the bot.');
+  process.exit(1);
+}
 
-// Set BOT_TOKEN in environment or replace below
-const bot = new Telegraf(process.env.BOT_TOKEN || 'YOUR_BOT_TOKEN_HERE');
+const { Telegraf } = require('telegraf');
+const bot = new Telegraf(token);
 
 bot.start((ctx) => {
   ctx.reply('Welcome to Unique Perspective 8!\n\nBrowse products: https://t.me/UniqueP8\nShop: https://shop.uniqueperspective8.com');

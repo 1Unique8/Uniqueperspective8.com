@@ -12,7 +12,9 @@ Checkout lives on [shop.uniqueperspective8.com](https://shop.uniqueperspective8.
 
 - [index.html](index.html) — Home
 - [Education](https://community.uniqueperspective8.com/education/) — Field & Mineral Education Hub (canonical slug `/education`)
-- [knowledge/](knowledge/) — Alias that redirects to `/education`
+- [rockhounding-education.html](rockhounding-education.html) — Rockhounding education path on this static site
+- [mineral-identification/](mineral-identification/) — Mineral identification guides
+- [ethical-sourcing/](ethical-sourcing/) — Ethical sourcing and the BC Free Miner Stewardship Standard
 - [about.html](about.html) — About
 - [ethics.html](ethics.html) — Ethics & Sustainability
 - [guidelines.html](guidelines.html) — All file links
@@ -30,15 +32,16 @@ Checkout lives on [shop.uniqueperspective8.com](https://shop.uniqueperspective8.
 
 ## Education Hub
 
-Canonical public URL: `https://community.uniqueperspective8.com/education/` (for now)
+Canonical public URL: `https://community.uniqueperspective8.com/education/`
 
-WordPress (when the theme in `uniqueperspective8-theme/` is active):
+This house site is static HTML. Education material published from this repo lives at:
 
-1. Create a page titled **Education Hub**.
-2. Set the permalink slug to `education`.
-3. In Page Attributes, choose template **Education Hub** (`page-education.php`).
-4. Optional: create a second page with slug `knowledge` and template **Knowledge Hub** so `/knowledge` 301s to `/education`.
-5. Create a post category `education` if you want journal posts to appear on the hub.
+- [rockhounding-education.html](rockhounding-education.html)
+- [mineral-identification/](mineral-identification/) and [mineral-identification/diagnostic-field-testing-guide/](mineral-identification/diagnostic-field-testing-guide/)
+- [ethical-sourcing/](ethical-sourcing/) and [ethical-sourcing/bc-free-miner-stewardship-standard/](ethical-sourcing/bc-free-miner-stewardship-standard/)
+- Downloadable guidelines listed from [guidelines.html](guidelines.html)
+
+House pages link readers to the community Education Hub for the broader field and mineral shelf. There is no `knowledge/` directory in this repository.
 
 ## Deployment
 
