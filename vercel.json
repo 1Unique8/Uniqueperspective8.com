@@ -1,0 +1,139 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "cleanUrls": false,
+  "outputDirectory": ".",
+  "redirects": [
+    {
+      "source": "/assets",
+      "destination": "/assets/",
+      "permanent": true
+    },
+    {
+      "source": "/assets/social",
+      "destination": "/assets/social/",
+      "permanent": true
+    },
+    {
+      "source": "/data",
+      "destination": "/data/",
+      "permanent": true
+    },
+    {
+      "source": "/docs",
+      "destination": "/docs/",
+      "permanent": true
+    },
+    {
+      "source": "/downloads",
+      "destination": "/downloads/",
+      "permanent": true
+    },
+    {
+      "source": "/ethical-sourcing",
+      "destination": "/ethical-sourcing/",
+      "permanent": true
+    },
+    {
+      "source": "/ethical-sourcing/bc-free-miner-stewardship-standard",
+      "destination": "/ethical-sourcing/bc-free-miner-stewardship-standard/",
+      "permanent": true
+    },
+    {
+      "source": "/images",
+      "destination": "/images/",
+      "permanent": true
+    },
+    {
+      "source": "/images/home",
+      "destination": "/images/home/",
+      "permanent": true
+    },
+    {
+      "source": "/images/inventory",
+      "destination": "/images/inventory/",
+      "permanent": true
+    },
+    {
+      "source": "/images/luxury",
+      "destination": "/images/luxury/",
+      "permanent": true
+    },
+    {
+      "source": "/images/place",
+      "destination": "/images/place/",
+      "permanent": true
+    },
+    {
+      "source": "/images/products",
+      "destination": "/images/products/",
+      "permanent": true
+    },
+    {
+      "source": "/mineral-identification",
+      "destination": "/mineral-identification/",
+      "permanent": true
+    },
+    {
+      "source": "/mineral-identification/diagnostic-field-testing-guide",
+      "destination": "/mineral-identification/diagnostic-field-testing-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/scripts",
+      "destination": "/scripts/",
+      "permanent": true
+    },
+    {
+      "source": "/telegram-bot",
+      "destination": "/telegram-bot/",
+      "permanent": true
+    },
+    {
+      "source": "/uniqueperspective8-theme",
+      "destination": "/uniqueperspective8-theme/",
+      "permanent": true
+    },
+    {
+      "source": "/uniqueperspective8-theme/assets",
+      "destination": "/uniqueperspective8-theme/assets/",
+      "permanent": true
+    },
+    {
+      "source": "/uniqueperspective8-theme/assets/luxury",
+      "destination": "/uniqueperspective8-theme/assets/luxury/",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/:path((?!.*\\.).*)",
+      "destination": "/:path.html"
+    }
+  ],
+  "routes": [
+    {
+      "src": "^/blog$",
+      "dest": "/blog.html"
+    },
+    {
+      "src": "^/contact$",
+      "dest": "/contact.html"
+    },
+    {
+      "src": "^/specimens$",
+      "dest": "/specimens.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; object-src 'none'; base-uri 'self'; script-src 'self' https://up8-chat.vercel.app 'sha256-FCBjEU6Eyoyz+CtEAA4VDxDFk0G3U/dR5jwI07B+VEI=' 'sha256-7sIODdymobvfYPPt6wwNrez6BeThf0pDCas9dRiR7Z0=' 'sha256-aXAhtrP42jVqksPXUuRNv/bArQwJ75YguoP5mP14E5k='; script-src-attr 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https://drive.google.com https://lh3.googleusercontent.com https://images.unsplash.com https://upload.wikimedia.org https://ecom-questions4uniqueperspective-yawkr.wordpress.com https://tsubakidemo.wpcomstaging.com; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://up8-chat.vercel.app; frame-src https://drive.google.com; form-action 'self' https://shop.uniqueperspective8.com; frame-ancestors 'none'; upgrade-insecure-requests"
+        }
+      ]
+    }
+  ]
+}
